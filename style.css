@@ -1,0 +1,196 @@
+.con{
+    background-color: red;
+    color: white;
+    .b{
+        background-color: black;
+        color: white;
+        border-radius: 10px;
+        border-color: white;
+        height: 30px;
+        width: 200px;
+        box-sizing: content-box;
+    }
+    .c{
+        padding-right: 50px;
+    }
+}
+.con1{
+    background-color: white;
+    .d{
+        padding-right: 70px;
+    }
+    .b1{
+        background-color:black;
+        color: white;
+        border-color:white;
+        border-radius: 10px;
+        box-sizing: border-box;
+        box-shadow: 10px;
+    
+    }
+}
+.con2{
+    background-color: cornsilk;
+    background: rgba(0,0,0, 0.5)url(Screenshot_8-2-2025_145941_www.innomatics.in.jpeg);
+    background-blend-mode: darken;
+    background-size: cover;
+    height:500px;
+    margin: 0px;
+}
+.con3{
+    padding:30px;
+    height: 350px;
+    padding-right: 300px;
+}
+.con4{
+    background-color: black;
+    color: white;
+    height: 600px;
+    padding: 10px;
+    .e{
+        background-color:black;
+        border-color: white ;
+        border-radius: 10px ;
+        box-sizing: content-box;
+        border: 2px solid white;
+        width:400px;
+        height: 500px;
+    }
+}
+.conin1{
+    display: flex;
+    gap: 40px;
+    padding-left: 100px;
+}
+.b2{
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+}
+.con5{
+    background-color:whitesmoke;
+    height: 500px;
+    .conin2{
+        border: 2px solid black;
+        width: 500px;
+    }
+}
+.con6{
+    display: flex;
+    gap: 40px;
+    padding-left: 100px;
+
+}
+.b3{
+    border: 2px solid red;
+    box-sizing: content-box;
+    border-radius: 10px;
+    border-style: groove;
+    width: 150px;
+    height: 50px;
+    background-color: white;
+
+}
+.cl{
+    background-color: white;
+    padding-left: 10px;
+}
+.con7{
+    background-color: black;
+    color: white;
+    padding-left: 200px;
+    .b4{
+        background-color: red;
+        border: 1px solid white;
+        box-sizing:border-box;
+        color: white;
+        width: 150px;
+        height: 50px;
+        border-radius: 20px;
+        text-size-adjust: 100px;
+        border-style: groove;
+    }
+    .s{
+        padding-left: 200px;
+    }
+}
+.con8{
+    background-color: whitesmoke;
+    padding-top: 10px;
+}
+.dd{
+    padding: 150px;
+    padding-top: 20px;
+    padding-right: 50px;
+    row-gap: 10px; 
+    
+    .v{
+        border-radius: 2px;
+        border: 2px solid black;
+        box-sizing: content-box;
+        border-radius: 10px;
+    }
+}
+.con9{
+    padding: 90px;
+    padding-top: 10px;
+}
+.conin5{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.z{
+    width: 400px;
+    border: 2px solid black ;
+}
+.con10{
+    background-color: black;
+    color: white;
+}
+.dh{
+    display: flex;
+    gap: 90px;
+}
+.y{
+    width: 400px;
+
+}
+.y2{
+    width: 200px;
+    height: 500px;
+}
+.y3{
+    width: 400px;
+    height: 500px;
+}
+.con10{
+    padding: 100px;
+    padding-top: 10px;
+    height: 600px;
+}
+.con11{
+    background-color: grey;
+    padding-top: 20px;
+    padding: 20px;
+    
+}
+#ff{
+    position: fixed;
+    right: -60px;
+    top:300px;
+    background-color: #E63135;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 20px;
+    border-style: solid;
+    border-color: white;
+    border-radius: 5px;
+    border-width: 2px;
+    
+    rotate:360deg;
+}
+
